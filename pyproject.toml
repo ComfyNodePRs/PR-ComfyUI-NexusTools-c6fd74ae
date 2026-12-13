@@ -1,0 +1,14 @@
+[project]
+name = "comfyui-nexustools"
+version = "0.1.0"
+description = "NexusTools custom nodes for ComfyUI"
+license = "MIT AND Apache-2.0"
+license-files = ["LICENSE", "LICENSES/*", "THIRD_PARTY_NOTICES.md"]
+requires-python = ">=3.10"
+
+[project.urls]
+Repository = "https://github.com/NexusFred/ComfyUI-NexusTools"
+
+[tool.comfy]
+PublisherId = "nexusfred"
+DisplayName = "NexusTools"

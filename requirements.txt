@@ -1,0 +1,12 @@
+sherpa-onnx==1.13.8
+# Mel-Band RoFormer (Load Separation Model); tested with librosa 1.0.0 and rotary-embedding-torch 0.9.1
+librosa
+rotary-embedding-torch
+
+# onnxruntime is deliberately NOT listed. The SortFormer v2.1 diarization model (model A), ERes2Net Fixed Centroids (model D) and the Voice Changer need it,
+# but it ships in several mutually exclusive builds (onnxruntime, onnxruntime-gpu,
+# onnxruntime-openvino, ...) that all provide the same `onnxruntime` module, and pip cannot tell that
+# one of them is already installed: listing it here would install a second build next to yours and
+# can break a GPU setup. Install the build that fits your machine yourself; NexusTools loads it only
+# when model A or D or the Voice Changer is actually used; the Diarization Models Loader reports "Runtime dependency missing" until it
+# is available (see web/docs/models/sortformer_v2_1/en_US.md).

@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.claude/
+*.part
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini

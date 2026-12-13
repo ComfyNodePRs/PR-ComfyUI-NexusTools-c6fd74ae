@@ -1,0 +1,6 @@
+{
+  "NexusTools_Selection_Pin": { "label": "Pin" },
+  "NexusTools_Selection_Unpin": { "label": "Unpin" },
+  "NexusTools_Node_Settings": { "label": "Node settings" },
+  "NexusTools_Node_Help": { "label": "Node Help" }
+}
